@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Second Listen Overanalyzed Podcast</title>
+    <link>https://stuartpuzzles.github.io/SLOP-project</link>
+    <description>A podcast that critiques interviewing techniques from popular podcast episodes.</description>
+    <language>en</language>
+    <itunes:author>stuart puzzles</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href=""/>
+    <atom:link href="https://stuartpuzzles.github.io/SLOP-project/feed.xml" rel="self" type="application/rss+xml"
+      xmlns:atom="http://www.w3.org/2005/Atom"/>
+    <lastBuildDate>Mon, 20 Apr 2026 00:49:37 +0000</lastBuildDate>
+    <!-- EPISODES -->
+  </channel>
+</rss>
