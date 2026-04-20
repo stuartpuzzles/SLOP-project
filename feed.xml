@@ -14,5 +14,15 @@
       xmlns:atom="http://www.w3.org/2005/Atom"/>
     <lastBuildDate>Mon, 20 Apr 2026 00:49:37 +0000</lastBuildDate>
     <!-- EPISODES -->
+    <item>
+      <title>Critiquing the Sivers Interview</title>
+      <description>This episode critiques an interview with Derek Sivers, focusing on his philosophy of 'perspective utility'. The host argues that while Sivers' ideas are internally consistent, they become dangerous when applied to real-world decision-making without acknowledging objective reality.</description>
+      <enclosure url="https://archive.org/download/SLOP-project-001-2026-04-19/second-listen-overanalyzed-podcast_001_20260419.mp3" length="37032337" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://archive.org/download/SLOP-project-001-2026-04-19/second-listen-overanalyzed-podcast_001_20260419.mp3</guid>
+      <pubDate>Mon, 20 Apr 2026 01:02:40 +0000</pubDate>
+      <itunes:duration>00:42:56</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:author>stuart puzzles</itunes:author>
+    </item>
   </channel>
 </rss>
