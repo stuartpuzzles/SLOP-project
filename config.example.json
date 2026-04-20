@@ -1,0 +1,11 @@
+{
+  "podcast_name": "your-podcast-slug",
+  "podcast_title": "Your Podcast Title",
+  "podcast_author": "Your Name",
+  "podcast_description": "A short description of your podcast.",
+  "podcast_image_url": "",
+  "podcast_language": "en",
+  "gemini_api_key": "YOUR_GEMINI_API_KEY",
+  "internet_archive_identifier_prefix": "your-podcast-slug",
+  "github_pages_base_url": "https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME"
+}
